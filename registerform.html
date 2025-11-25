@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">    
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account</title>
+  <link rel="stylesheet" href="register.css?v=<?php echo time(); ?>">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="register-wrapper">
+    <div class="register-card">
+      <img src="images/image.png" alt="Logo" class="form-logo">
+      <h1>Create Account</h1>
+      <p class="subtitle">Join us by filling out the details below</p>
+
+      <form id="registerForm" action="register.php" method="POST">
+        <div class="name-group">
+          <input type="text" name="first_name" placeholder="First Name" required>
+          <input type="text" name="middle_name" placeholder="Middle Name" required>
+          <input type="text" name="last_name" placeholder="Last Name" required>
+        </div>
+
+         <select name="account_type" required>
+          <option value="">Select User Type</option>
+          <option value="2">Client</option>   <!-- Categorized as 2 -->
+          <option value="3">Accounting Officer</option> 
+          <option value="4">Budget Monitoring Officer</option>
+          <option value="5">Accountant</option>
+          <option value="6">President</option>
+        </select>
+        <!-- Select Department -->
+        <select name="department" required>
+          <option value="">Select Department</option>
+          <option value="IT">Faculty of Information Communication Technology</option>
+          <option value="HM">Faculty of Hospitality Management</option>
+          <option value="TM">Faculty of Tourism Management</option>
+          <option value="BA">Faculty Business and Management Education</option>
+          <option value="ACC">Faculty of Accountancy</option>
+          <option value="FN">Faculty of Nursing</option>
+          <option value="FC">Faculty of Criminology</option>
+          <option value="FJD">Faculty of Juris Doctors</option>
+          <option value="FTELA">Faculty of Teacher Education and Liberal Arts</option>
+          <option value="ACC_OFFICE">ACCOUNTING OFFICE</option>
+          <option value="BM">BUDGET MONITORING</option>
+           <option value="ACCOUNTANT"> ACCOUNTANT OFFICE</option>
+          <option value="PRESIDENT">PRESIDENT OFFICE</option>
+
+        </select>
+
+        <!-- Address -->
+        <input type="text" name="address" placeholder="Address" required>
+
+        <!-- Gender -->
+        <select name="gender" required>
+          <option value="">Select Gender</option>
+          <option value="Male">Male</option>
+          <option value="Female">Female</option>
+        </select>
+
+        <!-- Contact -->
+        <input type="text" name="contact" placeholder="Contact Number" required>
+
+        <!-- Email -->
+        <input type="email" name="email" placeholder="Email" required>
+
+        <!-- Password -->
+        <input type="password" name="password" placeholder="Password" required>
+
+        <!-- ✅ User Type Selection -->
+       
+
+        <button type="submit">Register Now</button>
+      </form>
+
+      <p class="login-link">
+        Already have an account? <a href="login.php">Login here</a>
+      </p>
+    </div>
+  </div>
+</body>
+</html>

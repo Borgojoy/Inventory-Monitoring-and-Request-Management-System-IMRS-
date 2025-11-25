@@ -1,0 +1,368 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+:root {  
+  --white: #ffffff;
+  --primary-color: rgb(57, 117, 245);
+  --primary-hover: rgba(15, 162, 221, 0.73);
+  --light-gray: #f8f8f8;
+  --dark-gray: #2c3e50;
+  --border-color: #e9ecef;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: var(--light-gray);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* ========== HEADER ========== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 1%;
+  background-color: var(--white);
+  font-size: 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 55px;
+  border-bottom: 1px solid var(--border-color);
+  z-index: 500;
+  flex-wrap: nowrap;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+header .header-left .logo {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+header .header-left span {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--dark-gray);
+  white-space: nowrap;
+}
+
+header .header-left .icon-container {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: var(--primary-color);
+  color: var(--white);
+  display: grid;
+  place-items: center;
+}
+
+header .header-right {
+  display: flex;
+  align-items: center;
+}
+
+header .header-right .icon-container {
+  width: 35px;
+  height: 35px;
+  color: var(--dark-gray);
+  cursor: pointer;
+  display: grid; 
+  place-items: center;
+  border-radius: 3px;
+}
+
+header .header-right img {    
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-left: 10px;
+}
+
+
+
+/* ========== SIDEBAR ========== */
+.content-area {
+  display: flex;
+  min-height: calc(100vh - 55px);
+}
+
+.sidebar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 250px;
+  height: calc(100vh - 55px);
+  margin-top: 55px;
+  background-color: var(--white);
+  border-right: 1px solid var(--border-color);
+  padding: 30px 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: all 0.3s ease;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar ul a {
+  display: block;
+  padding: 15px 10px;
+  border-radius: 10px;
+  color: var(--dark-gray);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.sidebar ul a:hover {
+  background-color: var(--light-gray);
+  color: var(--primary-color);
+}
+
+.sidebar ul a i {
+  margin-right: 10px;
+}
+
+.sidebar ul .first-link,
+.sidebar ul .active {
+  margin-top: 20px;
+  margin-bottom: 20px;
+  background-color: var(--primary-color);
+  color: var(--white);
+}
+
+/* ======= MAIN CONTENT ======= */
+.main-content {
+  margin-top: 85px;
+  width: 100%;
+  height: calc(100vh - 55px);
+  margin-left: 250px;
+  padding: 0 25px;
+}
+
+.title-header {
+  display: grid;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+.title-left h1 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: var(--dark-gray);
+  margin-bottom: 5px;
+  text-align: center;
+}
+
+.sub-title {
+  font-size: 0.8rem;
+  color: var(--dark-gray);    
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.main-content .container {
+  margin-top: 20px;
+  background: #ffffff;
+  padding: 10px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  overflow-x: auto;
+}
+
+/* ======= FORM ======= */
+.main-content .title {
+  margin-bottom: 20px;
+  color: var(--dark-gray);
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.main-content i {
+  font-size: 1.5rem;
+  color: #1871b6;
+}
+
+.main-content span {
+  margin-left: 10px;
+  font-size: 1.5rem;
+  color: var(--dark-gray);
+}
+
+.form-container {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  margin-bottom: 40px;
+  
+}
+
+@media (min-width: 768px) {
+  .form-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-field label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #090909;
+  margin-bottom: 4px;
+}
+
+.form-field input,
+.form-field select {
+  width: 100%;
+  padding: 10px 16px;
+  border: 2px solid var(--border-color);
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s ease-in-out;
+}
+
+.form-field input:focus {
+  border-color: var(--primary-color);
+}
+
+.form-full-width {
+  grid-column: 1 / -1;
+}
+
+/* ======= BUTTONS ======= */
+.button-container,
+.button-container2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 20px 0;
+  gap: 20px;
+  flex-wrap: wrap; /* ✅ Makes buttons stack nicely on small screens */
+}
+
+.button-container .btn,
+.button-container2 .save-btn {
+  background-color: rgb(39, 104, 243);
+  color: white;
+  font-size: 1rem;
+  padding: 12px 24px;
+  border: 1px solid rgb(39, 104, 243);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+  text-align: center;
+  width: 100%;
+  max-width: 250px;
+}
+
+.button-container .btn:hover,
+.button-container2 .save-btn:hover {
+  background-color: rgb(23, 164, 219);
+}
+
+.button-container .btn i,
+.button-container2 .save-btn i {
+  margin-right: 10px;
+  color: white;
+  font-size: 1rem;
+}
+
+/* ======= TOAST NOTIFICATIONS ======= */
+.toast {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  padding: 15px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  z-index: 9999;
+  opacity: 0;
+  transform: translateY(-20px);
+  transition: opacity 0.5s, transform 0.5s;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.toast.success {
+  background: #28a745;
+  color: #fff;
+  border-left: 5px solid #1e7e34;
+}
+
+.toast.error {
+  background: #dc3545;
+  color: #fff;
+  border-left: 5px solid #a71d2a;
+}
+
+.menu-toggle {
+  display: none; /* hidden by default */
+  cursor: pointer;
+  font-size: 25px;
+  color: var(--dark-gray);
+  padding: 5px;
+}
+
+/* Responsive behavior */
+@media (max-width: 992px) {
+  .menu-toggle {
+    display: inline-block;
+  
+  }
+
+  aside.sidebar {
+    position: fixed;
+    left: -260px; /* hide sidebar off-screen */
+    width: 250px;
+    height: calc(100vh - 55px);
+    transition: left 0.3s ease;
+    z-index: 1000;
+  }
+
+  aside.sidebar.sidebar-open {
+    left: 0; /* show sidebar when toggled */
+  }
+
+  .main-content {
+    margin-left: 0 !important;
+    transition: margin-left 0.3s ease;
+  }
+}
+
+/* Desktop behavior */
+@media (min-width: 993px) {
+  aside.sidebar {
+    left: 0 !important;
+  }
+
+  .main-content {
+    margin-left: 250px;
+  }
+}

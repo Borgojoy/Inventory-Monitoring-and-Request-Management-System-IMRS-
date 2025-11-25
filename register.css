@@ -1,0 +1,260 @@
+
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+* {
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-image: url('images/7307d94c-f066-40c0-8d6e-d7ba85719deb.jpeg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  position: relative;
+}
+
+/* Dark blurred overlay */
+body::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  z-index: 0;
+}
+
+.register-wrapper {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  width: 100%;
+  padding: 20px;
+  position: relative;
+  z-index: 1;
+}
+
+.register-card {
+  background: rgba(255, 255, 255, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 20px;
+  -webkit-box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4),
+              inset 0 0 15px rgba(255, 255, 255, 0.1);
+          box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4),
+              inset 0 0 15px rgba(255, 255, 255, 0.1);
+  padding: 40px 35px;
+  width: 100%;
+  max-width: 600px;
+  text-align: center;
+  -webkit-animation: fadeIn 0.8s ease;
+          animation: fadeIn 0.8s ease;
+  color: #fff;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  -webkit-transition: all 0.3s ease;
+  -o-transition: all 0.3s ease;
+  transition: all 0.3s ease;
+}
+
+.form-logo {
+  width: 80px;
+  height: 80px;
+  -o-object-fit: contain;
+     object-fit: contain;
+  margin-bottom: 15px;
+}
+
+h1 {
+  font-weight: 600;
+  color: #fff;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  color: #eee;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+form {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 15px;
+}
+
+.name-group {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 10px;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+}
+
+.name-group input {
+  -webkit-box-flex: 1;
+      -ms-flex: 1;
+          flex: 1;
+}
+
+/* Glass style for inputs */
+input, select {
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  font-size: 14px;
+  -webkit-transition: all 0.3s ease;
+  -o-transition: all 0.3s ease;
+  transition: all 0.3s ease;
+}
+
+input::-webkit-input-placeholder {
+  color: #ddd;
+}
+
+input::-moz-placeholder {
+  color: #ddd;
+}
+
+input:-ms-input-placeholder {
+  color: #ddd;
+}
+
+input::-ms-input-placeholder {
+  color: #ddd;
+}
+
+input::placeholder, select {
+  color: #ddd;
+}
+
+select option {
+  color: #333;
+}
+
+/* Focus or typing effect */
+input:not(:-moz-placeholder-shown) 
+select:not(:-moz-placeholder-shown) {
+  background: #ffffff;
+  color: #222;
+  border-color: #4f9aff;
+  outline: none;
+  box-shadow: 0 0 10px rgba(79, 154, 255, 0.5);
+}
+input:not(:-ms-input-placeholder) 
+select:not(:-ms-input-placeholder) {
+  background: #ffffff;
+  color: #222;
+  border-color: #4f9aff;
+  outline: none;
+  box-shadow: 0 0 10px rgba(79, 154, 255, 0.5);
+}
+input:focus, select:focus,
+input:not(:placeholder-shown) 
+select:not(:placeholder-shown) {
+  background: #ffffff;
+  color: #222;
+  border-color: #4f9aff;
+  outline: none;
+  -webkit-box-shadow: 0 0 10px rgba(79, 154, 255, 0.5);
+          box-shadow: 0 0 10px rgba(79, 154, 255, 0.5);
+}
+
+button {
+  background: -o-linear-gradient(315deg, #4f9aff, #3a80e5);
+  background: linear-gradient(135deg, #4f9aff, #3a80e5);
+  color: white;
+  border: none;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  -webkit-transition: all 0.3s ease;
+  -o-transition: all 0.3s ease;
+  transition: all 0.3s ease;
+  -webkit-box-shadow: 0 4px 10px rgba(79, 154, 255, 0.4);
+          box-shadow: 0 4px 10px rgba(79, 154, 255, 0.4);
+}
+
+button:hover {
+  background: -o-linear-gradient(315deg, #3a80e5, #2c65c9);
+  background: linear-gradient(135deg, #3a80e5, #2c65c9);
+  -webkit-transform: translateY(-2px);
+      -ms-transform: translateY(-2px);
+          transform: translateY(-2px);
+  -webkit-box-shadow: 0 6px 14px rgba(79, 154, 255, 0.5);
+          box-shadow: 0 6px 14px rgba(79, 154, 255, 0.5);
+}
+
+.login-link {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #ccc;
+}
+
+.login-link a {
+  color: #4f9aff;
+  font-weight: 500;
+  text-decoration: none;
+  -webkit-transition: all 0.2s ease;
+  -o-transition: all 0.2s ease;
+  transition: all 0.2s ease;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}
+
+/* Fade-in animation */
+@-webkit-keyframes fadeIn {
+  from { opacity: 0; -webkit-transform: translateY(20px); transform: translateY(20px); }
+  to { opacity: 1; -webkit-transform: translateY(0); transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; -webkit-transform: translateY(20px); transform: translateY(20px); }
+  to { opacity: 1; -webkit-transform: translateY(0); transform: translateY(0); }
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  .register-card {
+    padding: 30px 20px;
+    width: 90%;
+  }
+
+  .name-group {
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+        -ms-flex-direction: column;
+            flex-direction: column;
+  }
+}
